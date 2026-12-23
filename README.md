@@ -1,4 +1,4 @@
-## Hola, ¡Soy Cristian Chisaba!💤
+## Buenos días, buenas tardes y buenas noches💤
 
 <a href="https://www.linkedin.com/in/cristian-david-osorio-8368693a2/">
   <img align="left" alt="Cristian's LinkedIn" width="24px" src="https://img.icons8.com/nolan/96/linkedin.png" />
@@ -21,7 +21,7 @@
 - 🌱 Currently developing web applications and automated management systems.
 - 🔍 Passionate about continuous improvement, technology, and problem-solving.
 
-**Languages and Tools:**
+**Languages and Tools in this monda:**
 
 <code><img height="20" src="https://img.icons8.com/nolan/96/javascript.png"></code> JavaScript
 
@@ -52,5 +52,5 @@
 ---
 
 <p align="center">
-  <i>"Turning ideas into practical technological solutions."</i>
+  <i>"All we needs is love"</i>
 </p>
